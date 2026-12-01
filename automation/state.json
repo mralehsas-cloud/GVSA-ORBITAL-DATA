@@ -1,13 +1,11 @@
 {
   "feeds": {
     "iss": {
-      "last_attempt_unix": 1795989005.324978,
-      "last_attempt_utc": "2026-11-29T21:50:05Z",
-      "last_epoch_utc": "2026-11-28T00:58:03Z",
-      "last_error": "UPSTREAM_HTTP_503",
-      "last_success_utc": "2026-11-28T10:37:31Z",
-      "no_request_before_unix": 1796075405.324978,
-      "status": "SKIPPED_AFTER_PROVIDER_ERROR"
+      "last_attempt_unix": 1796100383.4581053,
+      "last_attempt_utc": "2026-12-01T04:46:23Z",
+      "last_epoch_utc": "2026-11-30T21:04:01Z",
+      "last_success_utc": "2026-12-01T04:46:23Z",
+      "status": "PUBLISHED"
     },
     "starlink": {
       "last_attempt_unix": 1796039543.143058,
@@ -16,7 +14,7 @@
       "last_error": "UPSTREAM_NETWORK_OR_TLS_FAILURE: TimeoutError: timed out",
       "last_success_utc": "2026-11-29T10:39:03Z",
       "no_request_before_unix": 1796125943.143058,
-      "status": "FAILED_PROVIDER_OR_SCHEMA"
+      "status": "PROVIDER_BACKOFF"
     }
   },
   "schema": "gvsa-public-orbit-1"
