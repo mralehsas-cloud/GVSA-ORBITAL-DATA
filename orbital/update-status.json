@@ -1,21 +1,21 @@
 {
   "feeds": {
     "iss": {
-      "epoch_utc": "2026-11-30T21:04:01Z",
+      "epoch_utc": "2026-12-01T21:49:48Z",
       "error": null,
-      "last_attempt_utc": "2026-12-01T04:46:23Z",
-      "last_success_utc": "2026-12-01T04:46:23Z",
+      "last_attempt_utc": "2026-12-02T05:55:00Z",
+      "last_success_utc": "2026-12-02T05:55:00Z",
       "status": "PUBLISHED"
     },
     "starlink": {
-      "epoch_utc": "2026-11-29T06:00:02Z",
-      "error": "UPSTREAM_NETWORK_OR_TLS_FAILURE: TimeoutError: timed out",
-      "last_attempt_utc": "2026-11-30T11:52:23Z",
-      "last_success_utc": "2026-11-29T10:39:03Z",
-      "status": "PROVIDER_BACKOFF"
+      "epoch_utc": "2026-12-01T22:51:37Z",
+      "error": null,
+      "last_attempt_utc": "2026-12-02T05:55:00Z",
+      "last_success_utc": "2026-12-02T05:55:00Z",
+      "status": "PUBLISHED"
     }
   },
   "schema": "gvsa-public-orbit-1",
   "source": "CelesTrak GP (original OMM; sample of 36 Starlink objects)",
-  "updated_at_utc": "2026-12-01T04:46:23Z"
+  "updated_at_utc": "2026-12-02T05:55:00Z"
 }
