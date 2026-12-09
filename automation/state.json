@@ -1,18 +1,20 @@
 {
   "feeds": {
     "iss": {
-      "last_attempt_unix": 1796762110.121108,
-      "last_attempt_utc": "2026-12-08T20:35:10Z",
+      "last_attempt_unix": 1796828675.1998193,
+      "last_attempt_utc": "2026-12-09T15:04:35Z",
       "last_epoch_utc": "2026-12-08T13:14:10Z",
+      "last_error": "UPSTREAM_HTTP_503",
       "last_success_utc": "2026-12-08T20:35:10Z",
-      "status": "PUBLISHED"
+      "no_request_before_unix": 1796915075.1998193,
+      "status": "FAILED_PROVIDER_OR_SCHEMA"
     },
     "starlink": {
       "last_attempt_unix": 1796762110.121108,
       "last_attempt_utc": "2026-12-08T20:35:10Z",
       "last_epoch_utc": "2026-12-08T16:00:01Z",
       "last_success_utc": "2026-12-08T20:35:10Z",
-      "status": "PUBLISHED"
+      "status": "SKIPPED_AFTER_PROVIDER_ERROR"
     }
   },
   "schema": "gvsa-public-orbit-1"
