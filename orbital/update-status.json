@@ -5,17 +5,17 @@
       "error": "UPSTREAM_HTTP_503",
       "last_attempt_utc": "2026-12-09T15:04:35Z",
       "last_success_utc": "2026-12-08T20:35:10Z",
-      "status": "FAILED_PROVIDER_OR_SCHEMA"
+      "status": "PROVIDER_BACKOFF"
     },
     "starlink": {
-      "epoch_utc": "2026-12-08T16:00:01Z",
+      "epoch_utc": "2026-12-10T00:04:35Z",
       "error": null,
-      "last_attempt_utc": "2026-12-08T20:35:10Z",
-      "last_success_utc": "2026-12-08T20:35:10Z",
-      "status": "SKIPPED_AFTER_PROVIDER_ERROR"
+      "last_attempt_utc": "2026-12-10T08:53:39Z",
+      "last_success_utc": "2026-12-10T08:53:39Z",
+      "status": "PUBLISHED"
     }
   },
   "schema": "gvsa-public-orbit-1",
   "source": "CelesTrak GP (original OMM; sample of 36 Starlink objects)",
-  "updated_at_utc": "2026-12-09T15:04:35Z"
+  "updated_at_utc": "2026-12-10T08:53:39Z"
 }

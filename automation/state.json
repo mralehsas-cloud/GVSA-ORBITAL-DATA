@@ -7,14 +7,14 @@
       "last_error": "UPSTREAM_HTTP_503",
       "last_success_utc": "2026-12-08T20:35:10Z",
       "no_request_before_unix": 1796915075.1998193,
-      "status": "FAILED_PROVIDER_OR_SCHEMA"
+      "status": "PROVIDER_BACKOFF"
     },
     "starlink": {
-      "last_attempt_unix": 1796762110.121108,
-      "last_attempt_utc": "2026-12-08T20:35:10Z",
-      "last_epoch_utc": "2026-12-08T16:00:01Z",
-      "last_success_utc": "2026-12-08T20:35:10Z",
-      "status": "SKIPPED_AFTER_PROVIDER_ERROR"
+      "last_attempt_unix": 1796892819.0424464,
+      "last_attempt_utc": "2026-12-10T08:53:39Z",
+      "last_epoch_utc": "2026-12-10T00:04:35Z",
+      "last_success_utc": "2026-12-10T08:53:39Z",
+      "status": "PUBLISHED"
     }
   },
   "schema": "gvsa-public-orbit-1"
