@@ -10,10 +10,10 @@
       "status": "PROVIDER_BACKOFF"
     },
     "starlink": {
-      "last_attempt_unix": 1797971265.4179003,
-      "last_attempt_utc": "2026-12-22T20:27:45Z",
-      "last_epoch_utc": "2026-12-22T12:27:36Z",
-      "last_success_utc": "2026-12-22T20:27:45Z",
+      "last_attempt_unix": 1798016036.3674974,
+      "last_attempt_utc": "2026-12-23T08:53:56Z",
+      "last_epoch_utc": "2026-12-23T06:00:02Z",
+      "last_success_utc": "2026-12-23T08:53:56Z",
       "status": "PUBLISHED"
     }
   },
