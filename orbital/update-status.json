@@ -5,17 +5,17 @@
       "error": "UPSTREAM_NETWORK_OR_TLS_FAILURE: TimeoutError: timed out",
       "last_attempt_utc": "2026-12-24T08:59:38Z",
       "last_success_utc": "2026-12-23T20:00:08Z",
-      "status": "FAILED_PROVIDER_OR_SCHEMA"
+      "status": "PROVIDER_BACKOFF"
     },
     "starlink": {
-      "epoch_utc": "2026-12-23T12:35:51Z",
+      "epoch_utc": "2026-12-24T06:00:02Z",
       "error": null,
-      "last_attempt_utc": "2026-12-23T20:00:08Z",
-      "last_success_utc": "2026-12-23T20:00:08Z",
-      "status": "SKIPPED_AFTER_PROVIDER_ERROR"
+      "last_attempt_utc": "2026-12-24T20:01:36Z",
+      "last_success_utc": "2026-12-24T20:01:36Z",
+      "status": "PUBLISHED"
     }
   },
   "schema": "gvsa-public-orbit-1",
   "source": "CelesTrak GP (original OMM; sample of 36 Starlink objects)",
-  "updated_at_utc": "2026-12-24T08:59:38Z"
+  "updated_at_utc": "2026-12-24T20:01:36Z"
 }

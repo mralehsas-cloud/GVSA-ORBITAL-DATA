@@ -7,14 +7,14 @@
       "last_error": "UPSTREAM_NETWORK_OR_TLS_FAILURE: TimeoutError: timed out",
       "last_success_utc": "2026-12-23T20:00:08Z",
       "no_request_before_unix": 1798189178.1441154,
-      "status": "FAILED_PROVIDER_OR_SCHEMA"
+      "status": "PROVIDER_BACKOFF"
     },
     "starlink": {
-      "last_attempt_unix": 1798056008.5140572,
-      "last_attempt_utc": "2026-12-23T20:00:08Z",
-      "last_epoch_utc": "2026-12-23T12:35:51Z",
-      "last_success_utc": "2026-12-23T20:00:08Z",
-      "status": "SKIPPED_AFTER_PROVIDER_ERROR"
+      "last_attempt_unix": 1798142496.0708194,
+      "last_attempt_utc": "2026-12-24T20:01:36Z",
+      "last_epoch_utc": "2026-12-24T06:00:02Z",
+      "last_success_utc": "2026-12-24T20:01:36Z",
+      "status": "PUBLISHED"
     }
   },
   "schema": "gvsa-public-orbit-1"
