@@ -12,10 +12,10 @@
       "error": null,
       "last_attempt_utc": "2026-12-24T20:01:36Z",
       "last_success_utc": "2026-12-24T20:01:36Z",
-      "status": "PUBLISHED"
+      "status": "SIX_HOUR_COOLDOWN"
     }
   },
   "schema": "gvsa-public-orbit-1",
   "source": "CelesTrak GP (original OMM; sample of 36 Starlink objects)",
-  "updated_at_utc": "2026-12-24T20:01:36Z"
+  "updated_at_utc": "2026-12-25T00:22:19Z"
 }

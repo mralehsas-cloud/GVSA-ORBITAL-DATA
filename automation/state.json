@@ -14,7 +14,7 @@
       "last_attempt_utc": "2026-12-24T20:01:36Z",
       "last_epoch_utc": "2026-12-24T06:00:02Z",
       "last_success_utc": "2026-12-24T20:01:36Z",
-      "status": "PUBLISHED"
+      "status": "SIX_HOUR_COOLDOWN"
     }
   },
   "schema": "gvsa-public-orbit-1"
