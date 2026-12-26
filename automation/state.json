@@ -1,18 +1,18 @@
 {
   "feeds": {
     "iss": {
-      "last_attempt_unix": 1798228611.5645876,
-      "last_attempt_utc": "2026-12-25T19:56:51Z",
-      "last_epoch_utc": "2026-12-25T04:28:58Z",
-      "last_success_utc": "2026-12-25T19:56:51Z",
-      "status": "SIX_HOUR_COOLDOWN"
+      "last_attempt_unix": 1798274880.4183629,
+      "last_attempt_utc": "2026-12-26T08:48:00Z",
+      "last_epoch_utc": "2026-12-25T16:51:43Z",
+      "last_success_utc": "2026-12-26T08:48:00Z",
+      "status": "PUBLISHED"
     },
     "starlink": {
-      "last_attempt_unix": 1798228611.5645876,
-      "last_attempt_utc": "2026-12-25T19:56:51Z",
-      "last_epoch_utc": "2026-12-25T08:00:01Z",
-      "last_success_utc": "2026-12-25T19:56:51Z",
-      "status": "SIX_HOUR_COOLDOWN"
+      "last_attempt_unix": 1798274880.4183629,
+      "last_attempt_utc": "2026-12-26T08:48:00Z",
+      "last_epoch_utc": "2026-12-26T06:00:02Z",
+      "last_success_utc": "2026-12-26T08:48:00Z",
+      "status": "PUBLISHED"
     }
   },
   "schema": "gvsa-public-orbit-1"
