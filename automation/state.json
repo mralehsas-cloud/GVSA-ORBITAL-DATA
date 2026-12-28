@@ -5,14 +5,14 @@
       "last_attempt_utc": "2026-12-27T18:56:59Z",
       "last_epoch_utc": "2026-12-26T16:04:20Z",
       "last_success_utc": "2026-12-27T08:59:27Z",
-      "status": "UNCHANGED_OLDER_OR_EQUAL_EPOCH"
+      "status": "SIX_HOUR_COOLDOWN"
     },
     "starlink": {
       "last_attempt_unix": 1798397819.230091,
       "last_attempt_utc": "2026-12-27T18:56:59Z",
       "last_epoch_utc": "2026-12-27T06:00:02Z",
       "last_success_utc": "2026-12-27T08:59:27Z",
-      "status": "UNCHANGED_OLDER_OR_EQUAL_EPOCH"
+      "status": "SIX_HOUR_COOLDOWN"
     }
   },
   "schema": "gvsa-public-orbit-1"
